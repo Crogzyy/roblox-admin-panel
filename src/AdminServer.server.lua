@@ -4,7 +4,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
 local ADMIN_USER_IDS = {
-    -- [123456789] = true, -- Replace with your numeric Roblox user ID.
+    [2244455361]
 }
 local ALLOW_PERSONAL_GAME_OWNER = true
 local PROTECT_OTHER_ADMINS = true
